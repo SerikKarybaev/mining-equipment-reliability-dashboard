@@ -1,0 +1,11 @@
+Equipment_ID,Equipment_Name,Area,Equipment_Type,Criticality
+EQ001,Jaw Crusher 1,Crushing,Crusher,High
+EQ002,Conveyor 1,Crushing,Conveyor,Medium
+EQ003,Conveyor 2,Crushing,Conveyor,Medium
+EQ004,SAG Mill 1,Grinding,Mill,High
+EQ005,Ball Mill 1,Grinding,Mill,High
+EQ006,Slurry Pump 1,Flotation,Pump,Medium
+EQ007,Slurry Pump 2,Flotation,Pump,Medium
+EQ008,Thickener 1,Flotation,Thickener,Medium
+EQ009,Air Compressor 1,Utilities,Compressor,High
+EQ010,Water Pump 1,Utilities,Pump,Low

@@ -1,0 +1,340 @@
+Failure_ID,Equipment_ID,Date,Failure_Type,Severity,Downtime_Hours,RCA_Status
+FAIL00001,EQ003,2024-09-16,Motor Failure,Minor,4,Completed
+FAIL00002,EQ001,2024-04-05,Motor Failure,Major,8,Completed
+FAIL00003,EQ004,2024-08-22,Bearing Failure,Major,5,Completed
+FAIL00004,EQ008,2024-06-15,Hydraulic Failure,Major,7,In Progress
+FAIL00005,EQ007,2024-11-12,Hydraulic Failure,Minor,2,Completed
+FAIL00006,EQ008,2024-01-06,Motor Failure,Minor,2,Completed
+FAIL00007,EQ005,2024-11-21,Motor Failure,Major,11,Completed
+FAIL00008,EQ007,2024-03-24,Motor Failure,Minor,3,Completed
+FAIL00009,EQ006,2024-08-11,Hydraulic Failure,Minor,4,In Progress
+FAIL00010,EQ006,2024-01-14,Hydraulic Failure,Minor,4,Completed
+FAIL00011,EQ004,2024-01-03,Hydraulic Failure,Minor,3,In Progress
+FAIL00012,EQ008,2024-11-07,Motor Failure,Minor,1,Completed
+FAIL00013,EQ001,2024-10-06,Hydraulic Failure,Major,7,In Progress
+FAIL00014,EQ004,2024-03-24,Motor Failure,Minor,1,Completed
+FAIL00015,EQ009,2024-07-25,Motor Failure,Major,9,Completed
+FAIL00016,EQ005,2024-11-10,Motor Failure,Major,11,Completed
+FAIL00017,EQ004,2024-12-15,Hydraulic Failure,Major,5,Completed
+FAIL00018,EQ007,2024-10-23,Motor Failure,Major,11,Completed
+FAIL00019,EQ005,2024-09-24,Hydraulic Failure,Minor,3,Completed
+FAIL00020,EQ005,2024-12-01,Motor Failure,Minor,1,Completed
+FAIL00021,EQ003,2024-04-15,Motor Failure,Major,7,Completed
+FAIL00022,EQ001,2024-12-29,Motor Failure,Critical,14,Completed
+FAIL00023,EQ004,2024-09-27,Hydraulic Failure,Major,10,In Progress
+FAIL00024,EQ006,2024-10-18,Motor Failure,Minor,1,Completed
+FAIL00025,EQ005,2024-03-16,Hydraulic Failure,Minor,2,Completed
+FAIL00026,EQ005,2024-05-23,Bearing Failure,Major,5,Completed
+FAIL00027,EQ006,2024-10-22,Motor Failure,Minor,3,Completed
+FAIL00028,EQ007,2024-06-07,Motor Failure,Minor,2,In Progress
+FAIL00029,EQ005,2024-03-01,Motor Failure,Minor,1,Completed
+FAIL00030,EQ007,2024-05-09,Motor Failure,Major,11,Completed
+FAIL00031,EQ001,2024-03-02,Hydraulic Failure,Major,10,Completed
+FAIL00032,EQ010,2024-09-12,Hydraulic Failure,Minor,4,Completed
+FAIL00033,EQ004,2024-08-22,Hydraulic Failure,Minor,4,Completed
+FAIL00034,EQ003,2024-11-23,Motor Failure,Major,12,Completed
+FAIL00035,EQ002,2024-01-04,Motor Failure,Major,6,In Progress
+FAIL00036,EQ004,2024-02-25,Hydraulic Failure,Major,12,Completed
+FAIL00037,EQ004,2024-11-03,Hydraulic Failure,Minor,2,Completed
+FAIL00038,EQ004,2024-04-17,Motor Failure,Major,10,Completed
+FAIL00039,EQ001,2024-01-01,Hydraulic Failure,Minor,1,Completed
+FAIL00040,EQ006,2024-02-29,Unknown,Critical,40,Completed
+FAIL00041,EQ003,2024-09-22,Motor Failure,Major,10,Completed
+FAIL00042,EQ005,2024-04-30,Motor Failure,Minor,3,In Progress
+FAIL00043,EQ007,2024-07-09,Bearing Failure,Minor,2,Completed
+FAIL00044,EQ007,2024-03-18,Hydraulic Failure,Minor,3,In Progress
+FAIL00045,EQ003,2024-02-11,Hydraulic Failure,Minor,2,Completed
+FAIL00046,EQ005,2024-10-04,Bearing Failure,Major,12,Completed
+FAIL00047,EQ009,2024-05-30,Bearing Failure,Minor,3,Completed
+FAIL00048,EQ010,2024-06-17,Motor Failure,Minor,2,Completed
+FAIL00049,EQ008,2024-11-22,Motor Failure,Major,12,Completed
+FAIL00050,EQ006,2024-09-01,Motor Failure,Minor,2,Not Started
+FAIL00051,EQ008,2024-08-22,Hydraulic Failure,Minor,3,Completed
+FAIL00052,EQ002,2024-03-25,Bearing Failure,Minor,1,Completed
+FAIL00053,EQ004,2024-09-23,Motor Failure,Major,5,Completed
+FAIL00054,EQ002,2024-03-07,Hydraulic Failure,Major,10,Completed
+FAIL00055,EQ003,2024-03-02,Motor Failure,Minor,2,In Progress
+FAIL00056,EQ004,2024-08-20,Bearing Failure,Minor,4,Completed
+FAIL00057,EQ005,2024-01-26,Motor Failure,Major,9,In Progress
+FAIL00058,EQ002,2024-04-22,Bearing Failure,Minor,2,Completed
+FAIL00059,EQ010,2024-03-25,Motor Failure,Minor,2,Completed
+FAIL00060,EQ001,2024-05-08,Hydraulic Failure,Major,6,Completed
+FAIL00061,EQ008,2024-04-24,Hydraulic Failure,Major,7,Completed
+FAIL00062,EQ008,2024-10-25,Motor Failure,Minor,4,Completed
+FAIL00063,EQ002,2024-02-14,Motor Failure,Minor,3,Completed
+FAIL00064,EQ010,2024-02-11,Hydraulic Failure,Major,8,Completed
+FAIL00065,EQ008,2024-09-06,Hydraulic Failure,Minor,2,In Progress
+FAIL00066,EQ006,2024-06-03,Hydraulic Failure,Minor,1,Completed
+FAIL00067,EQ004,2024-09-18,Motor Failure,Minor,3,Completed
+FAIL00068,EQ002,2024-12-13,Bearing Failure,Minor,3,Not Started
+FAIL00069,EQ004,2024-06-01,Unknown,Major,11,Completed
+FAIL00070,EQ004,2024-09-10,Hydraulic Failure,Minor,4,Completed
+FAIL00071,EQ005,2024-08-13,Hydraulic Failure,Minor,4,In Progress
+FAIL00072,EQ005,2024-06-10,Bearing Failure,Minor,1,Completed
+FAIL00073,EQ002,2024-04-29,Motor Failure,Major,6,Completed
+FAIL00074,EQ001,2024-01-18,Bearing Failure,Major,10,In Progress
+FAIL00075,EQ006,2024-11-12,Motor Failure,Minor,1,In Progress
+FAIL00076,EQ009,2024-07-28,Hydraulic Failure,Major,9,Completed
+FAIL00077,EQ001,2024-06-20,Motor Failure,Minor,1,Completed
+FAIL00078,EQ003,2024-02-24,Overheating,Major,7,Completed
+FAIL00079,EQ002,2024-12-10,Hydraulic Failure,Minor,4,Completed
+FAIL00080,EQ002,2024-02-11,Hydraulic Failure,Minor,2,Completed
+FAIL00081,EQ010,2024-09-14,Hydraulic Failure,Major,5,Completed
+FAIL00082,EQ004,2024-12-09,Motor Failure,Critical,46,Completed
+FAIL00083,EQ001,2024-03-09,Motor Failure,Major,8,Completed
+FAIL00084,EQ007,2024-12-11,Hydraulic Failure,Minor,3,Not Started
+FAIL00085,EQ004,2024-08-23,Bearing Failure,Major,12,Completed
+FAIL00086,EQ002,2024-09-09,Motor Failure,Major,10,Completed
+FAIL00087,EQ005,2024-12-06,Bearing Failure,Minor,2,In Progress
+FAIL00088,EQ003,2024-06-29,Hydraulic Failure,Minor,1,Completed
+FAIL00089,EQ001,2024-08-19,Bearing Failure,Minor,1,Completed
+FAIL00090,EQ008,2024-07-17,Overheating,Minor,4,Completed
+FAIL00091,EQ001,2024-05-31,Overheating,Major,11,In Progress
+FAIL00092,EQ005,2024-07-10,Overheating,Minor,3,Completed
+FAIL00093,EQ003,2024-08-24,Overheating,Major,10,Not Started
+FAIL00094,EQ008,2024-02-25,Overheating,Minor,2,In Progress
+FAIL00095,EQ006,2024-04-04,Overheating,Minor,1,In Progress
+FAIL00096,EQ002,2024-01-22,Motor Failure,Critical,27,Completed
+FAIL00097,EQ010,2024-02-28,Bearing Failure,Critical,20,In Progress
+FAIL00098,EQ005,2024-02-14,Motor Failure,Minor,1,In Progress
+FAIL00099,EQ002,2024-12-20,Motor Failure,Major,9,Completed
+FAIL00100,EQ005,2024-04-08,Hydraulic Failure,Major,5,Completed
+FAIL00101,EQ004,2024-07-02,Motor Failure,Minor,2,Completed
+FAIL00102,EQ004,2024-12-03,Motor Failure,Minor,4,In Progress
+FAIL00103,EQ007,2024-11-23,Hydraulic Failure,Minor,2,In Progress
+FAIL00104,EQ003,2024-07-19,Hydraulic Failure,Minor,2,Completed
+FAIL00105,EQ006,2024-09-08,Bearing Failure,Minor,1,Completed
+FAIL00106,EQ003,2024-02-29,Unknown,Major,9,Completed
+FAIL00107,EQ004,2024-08-13,Motor Failure,Major,10,Completed
+FAIL00108,EQ003,2024-11-28,Motor Failure,Minor,1,Completed
+FAIL00109,EQ006,2024-02-05,Overheating,Major,7,In Progress
+FAIL00110,EQ005,2024-04-21,Overheating,Major,10,Completed
+FAIL00111,EQ007,2024-06-03,Overheating,Minor,1,In Progress
+FAIL00112,EQ006,2024-02-25,Overheating,Minor,4,Completed
+FAIL00113,EQ003,2024-02-21,Overheating,Minor,1,Completed
+FAIL00114,EQ005,2024-04-02,Hydraulic Failure,Minor,2,Completed
+FAIL00115,EQ006,2024-10-08,Overheating,Critical,37,Completed
+FAIL00116,EQ007,2024-08-28,Overheating,Major,6,Not Started
+FAIL00117,EQ001,2024-10-14,Overheating,Major,7,Completed
+FAIL00118,EQ001,2024-10-07,Overheating,Critical,37,Completed
+FAIL00119,EQ004,2024-09-27,Overheating,Minor,3,Completed
+FAIL00120,EQ006,2024-08-27,Overheating,Major,5,Completed
+FAIL00121,EQ004,2024-11-27,Overheating,Minor,4,Completed
+FAIL00122,EQ001,2024-03-08,Overheating,Major,11,Completed
+FAIL00123,EQ005,2024-05-16,Overheating,Critical,36,Completed
+FAIL00124,EQ004,2024-05-31,Overheating,Major,9,Completed
+FAIL00125,EQ004,2024-01-10,Overheating,Minor,1,Completed
+FAIL00126,EQ008,2024-04-16,Overheating,Minor,4,Completed
+FAIL00127,EQ008,2024-05-27,Overheating,Major,8,Completed
+FAIL00128,EQ006,2024-08-19,Overheating,Major,8,Completed
+FAIL00129,EQ002,2024-05-27,Overheating,Critical,30,Not Started
+FAIL00130,EQ001,2024-01-10,Overheating,Minor,4,Completed
+FAIL00131,EQ007,2024-12-08,Overheating,Minor,4,Completed
+FAIL00132,EQ009,2024-02-17,Bearing Failure,Major,10,Completed
+FAIL00133,EQ008,2024-07-01,Overheating,Minor,4,Completed
+FAIL00134,EQ006,2024-10-11,Overheating,Critical,27,Not Started
+FAIL00135,EQ003,2024-03-21,Overheating,Critical,19,Completed
+FAIL00136,EQ004,2024-02-13,Overheating,Minor,2,Completed
+FAIL00137,EQ003,2024-01-05,Overheating,Major,6,Completed
+FAIL00138,EQ007,2024-12-25,Overheating,Minor,1,Completed
+FAIL00139,EQ009,2024-06-10,Overheating,Minor,2,Completed
+FAIL00140,EQ006,2024-02-20,Overheating,Minor,1,Completed
+FAIL00141,EQ010,2024-02-06,Overheating,Major,10,In Progress
+FAIL00142,EQ006,2024-03-24,Overheating,Minor,4,Completed
+FAIL00143,EQ004,2024-05-08,Overheating,Major,5,Completed
+FAIL00144,EQ001,2024-10-27,Overheating,Minor,2,Completed
+FAIL00145,EQ001,2024-02-24,Overheating,Major,11,Completed
+FAIL00146,EQ008,2024-06-26,Motor Failure,Major,6,Completed
+FAIL00147,EQ002,2024-08-18,Motor Failure,Major,6,In Progress
+FAIL00148,EQ008,2024-03-04,Overheating,Major,8,Completed
+FAIL00149,EQ001,2024-05-04,Overheating,Minor,4,Completed
+FAIL00150,EQ010,2024-12-13,Overheating,Minor,1,In Progress
+FAIL00151,EQ006,2024-12-22,Overheating,Critical,47,Completed
+FAIL00152,EQ005,2024-09-27,Overheating,Major,12,In Progress
+FAIL00153,EQ004,2024-06-21,Motor Failure,Minor,4,Completed
+FAIL00154,EQ004,2024-03-05,Overheating,Major,6,Completed
+FAIL00155,EQ002,2024-10-19,Overheating,Minor,1,In Progress
+FAIL00156,EQ008,2024-07-25,Overheating,Minor,3,In Progress
+FAIL00157,EQ008,2024-09-25,Overheating,Major,6,Completed
+FAIL00158,EQ001,2024-05-19,Bearing Failure,Major,12,In Progress
+FAIL00159,EQ003,2024-05-07,Overheating,Minor,1,In Progress
+FAIL00160,EQ004,2024-07-08,Overheating,Minor,1,Completed
+FAIL00161,EQ004,2024-04-11,Overheating,Minor,1,Completed
+FAIL00162,EQ009,2024-08-08,Overheating,Major,7,Completed
+FAIL00163,EQ001,2024-08-06,Overheating,Major,7,In Progress
+FAIL00164,EQ004,2024-06-06,Overheating,Minor,3,Completed
+FAIL00165,EQ003,2024-08-24,Overheating,Minor,3,Completed
+FAIL00166,EQ005,2024-08-12,Motor Failure,Minor,2,In Progress
+FAIL00167,EQ001,2024-08-20,Overheating,Major,7,Completed
+FAIL00168,EQ004,2024-08-14,Overheating,Minor,2,Completed
+FAIL00169,EQ005,2024-01-25,Overheating,Minor,2,In Progress
+FAIL00170,EQ004,2024-03-16,Overheating,Critical,16,Completed
+FAIL00171,EQ001,2024-07-26,Overheating,Minor,3,Completed
+FAIL00172,EQ006,2024-04-02,Overheating,Major,12,Completed
+FAIL00173,EQ002,2024-12-04,Overheating,Minor,3,Completed
+FAIL00174,EQ005,2024-08-04,Bearing Failure,Minor,3,In Progress
+FAIL00175,EQ006,2024-07-04,Overheating,Minor,2,Completed
+FAIL00176,EQ006,2024-01-31,Overheating,Minor,3,Completed
+FAIL00177,EQ005,2024-10-15,Overheating,Minor,2,In Progress
+FAIL00178,EQ008,2024-11-27,Overheating,Minor,3,In Progress
+FAIL00179,EQ006,2024-06-26,Overheating,Major,12,Completed
+FAIL00180,EQ004,2024-03-20,Overheating,Minor,4,Completed
+FAIL00181,EQ007,2024-12-15,Overheating,Minor,4,In Progress
+FAIL00182,EQ003,2024-04-26,Overheating,Major,12,Completed
+FAIL00183,EQ004,2024-12-31,Overheating,Minor,1,Completed
+FAIL00184,EQ001,2024-01-11,Overheating,Critical,23,In Progress
+FAIL00185,EQ004,2024-05-30,Overheating,Major,10,Completed
+FAIL00186,EQ006,2024-01-26,Overheating,Minor,1,Completed
+FAIL00187,EQ004,2024-04-26,Overheating,Minor,4,In Progress
+FAIL00188,EQ005,2024-03-20,Overheating,Critical,29,Completed
+FAIL00189,EQ002,2024-08-15,Overheating,Minor,2,Completed
+FAIL00190,EQ009,2024-05-15,Overheating,Critical,47,In Progress
+FAIL00191,EQ004,2024-11-05,Overheating,Minor,4,In Progress
+FAIL00192,EQ005,2024-01-06,Overheating,Major,10,Completed
+FAIL00193,EQ006,2024-09-22,Overheating,Minor,2,In Progress
+FAIL00194,EQ004,2024-03-31,Overheating,Minor,4,Completed
+FAIL00195,EQ002,2024-09-24,Overheating,Major,10,Completed
+FAIL00196,EQ003,2024-12-29,Overheating,Major,10,Completed
+FAIL00197,EQ008,2024-06-23,Overheating,Minor,2,In Progress
+FAIL00198,EQ009,2024-10-24,Overheating,Minor,4,Completed
+FAIL00199,EQ008,2024-08-14,Bearing Failure,Major,11,In Progress
+FAIL00200,EQ010,2024-02-04,Overheating,Minor,2,Completed
+FAIL00201,EQ007,2024-05-15,Overheating,Major,7,Completed
+FAIL00202,EQ004,2024-02-28,Overheating,Minor,3,Not Started
+FAIL00203,EQ002,2024-06-04,Overheating,Minor,4,Completed
+FAIL00204,EQ001,2024-07-27,Unknown,Minor,3,Not Started
+FAIL00205,EQ001,2024-12-25,Overheating,Major,7,Not Started
+FAIL00206,EQ001,2024-04-23,Overheating,Major,12,Completed
+FAIL00207,EQ009,2024-12-16,Overheating,Major,7,Completed
+FAIL00208,EQ004,2024-07-07,Overheating,Major,7,Completed
+FAIL00209,EQ007,2024-12-11,Overheating,Minor,2,Not Started
+FAIL00210,EQ007,2024-09-29,Overheating,Minor,2,Completed
+FAIL00211,EQ007,2024-03-20,Overheating,Minor,2,Completed
+FAIL00212,EQ008,2024-11-30,Overheating,Minor,4,Completed
+FAIL00213,EQ005,2024-03-31,Overheating,Minor,4,Completed
+FAIL00214,EQ005,2024-02-11,Overheating,Minor,4,Not Started
+FAIL00215,EQ004,2024-07-04,Overheating,Minor,1,Completed
+FAIL00216,EQ007,2024-01-20,Overheating,Minor,4,Completed
+FAIL00217,EQ007,2024-07-08,Overheating,Minor,3,In Progress
+FAIL00218,EQ002,2024-12-31,Motor Failure,Minor,4,Completed
+FAIL00219,EQ009,2024-12-18,Overheating,Major,5,Completed
+FAIL00220,EQ007,2024-01-01,Overheating,Minor,4,Not Started
+FAIL00221,EQ009,2024-05-14,Overheating,Minor,1,Completed
+FAIL00222,EQ003,2024-03-08,Hydraulic Failure,Minor,2,Completed
+FAIL00223,EQ002,2024-02-24,Bearing Failure,Minor,1,Completed
+FAIL00224,EQ006,2024-05-06,Overheating,Minor,4,In Progress
+FAIL00225,EQ003,2024-02-04,Overheating,Major,9,Completed
+FAIL00226,EQ001,2024-02-20,Overheating,Major,9,Completed
+FAIL00227,EQ005,2024-12-13,Overheating,Major,9,Completed
+FAIL00228,EQ004,2024-07-18,Overheating,Major,8,Completed
+FAIL00229,EQ004,2024-11-16,Overheating,Major,10,Completed
+FAIL00230,EQ001,2024-05-20,Motor Failure,Major,7,Not Started
+FAIL00231,EQ003,2024-05-26,Motor Failure,Critical,15,In Progress
+FAIL00232,EQ007,2024-02-14,Hydraulic Failure,Minor,4,Completed
+FAIL00233,EQ004,2024-10-26,Hydraulic Failure,Minor,3,Completed
+FAIL00234,EQ003,2024-04-25,Motor Failure,Minor,2,Completed
+FAIL00235,EQ003,2024-05-27,Motor Failure,Major,6,In Progress
+FAIL00236,EQ005,2024-05-20,Motor Failure,Minor,4,Completed
+FAIL00237,EQ004,2024-06-25,Hydraulic Failure,Minor,2,Completed
+FAIL00238,EQ010,2024-01-26,Bearing Failure,Minor,4,Completed
+FAIL00239,EQ001,2024-01-18,Hydraulic Failure,Minor,3,Not Started
+FAIL00240,EQ004,2024-06-17,Bearing Failure,Minor,4,Completed
+FAIL00241,EQ001,2024-01-27,Motor Failure,Minor,4,Completed
+FAIL00242,EQ008,2024-08-14,Motor Failure,Minor,2,Completed
+FAIL00243,EQ004,2024-07-09,Hydraulic Failure,Critical,29,Completed
+FAIL00244,EQ007,2024-08-21,Hydraulic Failure,Critical,44,Completed
+FAIL00245,EQ005,2024-10-31,Bearing Failure,Major,7,Completed
+FAIL00246,EQ007,2024-03-01,Hydraulic Failure,Major,6,Completed
+FAIL00247,EQ002,2024-10-07,Motor Failure,Minor,2,Completed
+FAIL00248,EQ005,2024-12-10,Unknown,Minor,2,In Progress
+FAIL00249,EQ003,2024-09-02,Motor Failure,Major,6,Completed
+FAIL00250,EQ004,2024-01-15,Motor Failure,Critical,41,In Progress
+FAIL00251,EQ005,2024-12-21,Motor Failure,Minor,2,Not Started
+FAIL00252,EQ002,2024-02-17,Hydraulic Failure,Minor,4,Not Started
+FAIL00253,EQ004,2024-12-05,Bearing Failure,Minor,3,In Progress
+FAIL00254,EQ004,2024-07-03,Unknown,Major,7,In Progress
+FAIL00255,EQ004,2024-04-12,Bearing Failure,Major,12,Completed
+FAIL00256,EQ004,2024-05-14,Motor Failure,Major,6,Completed
+FAIL00257,EQ001,2024-11-03,Hydraulic Failure,Minor,2,Completed
+FAIL00258,EQ005,2024-10-20,Hydraulic Failure,Minor,2,Completed
+FAIL00259,EQ009,2024-03-31,Hydraulic Failure,Minor,2,Completed
+FAIL00260,EQ005,2024-08-02,Bearing Failure,Major,9,In Progress
+FAIL00261,EQ006,2024-10-25,Motor Failure,Minor,4,Completed
+FAIL00262,EQ004,2024-03-20,Motor Failure,Major,6,Completed
+FAIL00263,EQ006,2024-03-16,Hydraulic Failure,Major,6,In Progress
+FAIL00264,EQ004,2024-05-08,Bearing Failure,Minor,4,Not Started
+FAIL00265,EQ005,2024-05-05,Bearing Failure,Minor,2,Completed
+FAIL00266,EQ004,2024-12-23,Bearing Failure,Minor,3,Completed
+FAIL00267,EQ003,2024-09-18,Unknown,Minor,2,Completed
+FAIL00268,EQ004,2024-07-23,Hydraulic Failure,Major,6,Not Started
+FAIL00269,EQ005,2024-10-15,Motor Failure,Minor,2,Completed
+FAIL00270,EQ005,2024-01-03,Motor Failure,Major,5,Not Started
+FAIL00271,EQ001,2024-07-27,Motor Failure,Minor,2,Completed
+FAIL00272,EQ002,2024-07-29,Hydraulic Failure,Major,10,Completed
+FAIL00273,EQ004,2024-02-16,Motor Failure,Minor,4,In Progress
+FAIL00274,EQ002,2024-04-12,Bearing Failure,Minor,2,Completed
+FAIL00275,EQ002,2024-03-06,Motor Failure,Minor,4,Completed
+FAIL00276,EQ008,2024-12-11,Hydraulic Failure,Major,12,Completed
+FAIL00277,EQ009,2024-09-22,Motor Failure,Minor,1,Completed
+FAIL00278,EQ003,2024-04-01,Motor Failure,Critical,21,In Progress
+FAIL00279,EQ003,2024-09-11,Motor Failure,Minor,3,In Progress
+FAIL00280,EQ005,2024-10-02,Motor Failure,Minor,1,Completed
+FAIL00281,EQ004,2024-06-01,Bearing Failure,Minor,3,Completed
+FAIL00282,EQ003,2024-06-17,Hydraulic Failure,Critical,44,In Progress
+FAIL00283,EQ001,2024-03-23,Motor Failure,Major,11,In Progress
+FAIL00284,EQ001,2024-04-29,Bearing Failure,Major,8,Completed
+FAIL00285,EQ008,2024-04-08,Hydraulic Failure,Minor,2,Completed
+FAIL00286,EQ008,2024-09-11,Bearing Failure,Critical,15,Completed
+FAIL00287,EQ007,2024-12-10,Motor Failure,Minor,3,Not Started
+FAIL00288,EQ003,2024-04-28,Motor Failure,Minor,1,Completed
+FAIL00289,EQ003,2024-01-03,Motor Failure,Minor,4,Completed
+FAIL00290,EQ008,2024-10-10,Hydraulic Failure,Major,9,Completed
+FAIL00291,EQ009,2024-10-04,Hydraulic Failure,Major,6,Completed
+FAIL00292,EQ006,2024-11-03,Hydraulic Failure,Minor,2,Completed
+FAIL00293,EQ004,2024-11-19,Bearing Failure,Minor,4,Completed
+FAIL00294,EQ003,2024-10-19,Hydraulic Failure,Major,6,Completed
+FAIL00295,EQ003,2024-12-04,Hydraulic Failure,Minor,4,Completed
+FAIL00296,EQ003,2024-11-20,Motor Failure,Major,10,Completed
+FAIL00297,EQ008,2024-01-18,Bearing Failure,Minor,1,Not Started
+FAIL00298,EQ002,2024-04-24,Motor Failure,Minor,1,Completed
+FAIL00299,EQ005,2024-08-25,Hydraulic Failure,Minor,3,Not Started
+FAIL00300,EQ005,2024-05-25,Motor Failure,Major,7,Completed
+FAIL00301,EQ004,2024-09-17,Hydraulic Failure,Major,8,Not Started
+FAIL00302,EQ008,2024-02-21,Bearing Failure,Major,9,In Progress
+FAIL00303,EQ008,2024-11-26,Hydraulic Failure,Critical,33,Completed
+FAIL00304,EQ007,2024-02-13,Hydraulic Failure,Minor,2,Completed
+FAIL00305,EQ008,2024-10-23,Bearing Failure,Critical,43,Completed
+FAIL00306,EQ004,2024-07-27,Motor Failure,Major,12,Completed
+FAIL00307,EQ006,2024-11-21,Motor Failure,Minor,1,Completed
+FAIL00308,EQ008,2024-10-12,Bearing Failure,Critical,17,Completed
+FAIL00309,EQ007,2024-02-23,Motor Failure,Critical,28,In Progress
+FAIL00310,EQ008,2024-06-03,Hydraulic Failure,Major,5,Completed
+FAIL00311,EQ007,2024-12-31,Unknown,Minor,2,Completed
+FAIL00312,EQ001,2024-01-05,Motor Failure,Minor,1,Completed
+FAIL00313,EQ001,2024-01-06,Hydraulic Failure,Minor,4,Completed
+FAIL00314,EQ002,2024-06-30,Bearing Failure,Minor,4,Completed
+FAIL00315,EQ004,2024-11-09,Bearing Failure,Minor,1,Completed
+FAIL00316,EQ001,2024-03-27,Bearing Failure,Critical,45,Completed
+FAIL00317,EQ007,2024-04-24,Motor Failure,Major,11,In Progress
+FAIL00318,EQ007,2024-11-13,Hydraulic Failure,Minor,2,Completed
+FAIL00319,EQ001,2024-10-31,Unknown,Minor,2,Completed
+FAIL00320,EQ004,2024-07-16,Hydraulic Failure,Minor,1,Completed
+FAIL00321,EQ001,2024-04-25,Bearing Failure,Minor,4,Completed
+FAIL00322,EQ008,2024-08-02,Motor Failure,Critical,44,Completed
+FAIL00323,EQ006,2024-12-01,Bearing Failure,Minor,1,Completed
+FAIL00324,EQ005,2024-03-10,Motor Failure,Critical,39,Completed
+FAIL00325,EQ009,2024-01-19,Hydraulic Failure,Minor,1,Completed
+FAIL00326,EQ008,2024-01-16,Hydraulic Failure,Minor,3,In Progress
+FAIL00327,EQ001,2024-06-02,Bearing Failure,Major,5,Completed
+FAIL00328,EQ004,2024-01-03,Motor Failure,Major,12,Completed
+FAIL00329,EQ004,2024-03-30,Hydraulic Failure,Critical,31,Completed
+FAIL00330,EQ005,2024-09-25,Hydraulic Failure,Critical,32,Completed
+FAIL00331,EQ002,2024-03-03,Hydraulic Failure,Minor,2,Completed
+FAIL00332,EQ007,2024-10-23,Hydraulic Failure,Minor,3,Completed
+FAIL00333,EQ008,2024-08-25,Hydraulic Failure,Minor,1,Completed
+FAIL00334,EQ003,2024-09-13,Hydraulic Failure,Minor,3,Not Started
+FAIL00335,EQ003,2024-09-28,Bearing Failure,Minor,2,Completed
+FAIL00336,EQ009,2024-04-23,Motor Failure,Major,11,Not Started
+FAIL00337,EQ008,2024-04-09,Hydraulic Failure,Minor,4,In Progress
+FAIL00338,EQ005,2024-01-27,Hydraulic Failure,Major,6,Completed
+FAIL00339,EQ001,2024-07-22,Motor Failure,Minor,2,Completed
