@@ -213,4 +213,4 @@ Serik Karybayev
 
 Background:
 - 10+ years in SAP PM / Maintenance Management
-- Product Analyst"# mining-equipment-reliability-dashboard" 
+- Product Analyst
